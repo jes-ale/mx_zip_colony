@@ -1,11 +1,15 @@
 # Readme mx_zip_colony/correos_de_mexico
 
-## Description
-This project aims to process city, colony and postal code (zip code) data files to generate two ODS files ready for using as datasets with the validated (aginst a fiscal dataset) relationships between states, cities, zipcodes, and colonies in Mexico. 
-The city file is exported from Odoo 16+, while the zip code and colony files are obtained from the Correos de México website. The validation file is obtained from the SAT website.
-The output consists of two files containing zip codes and colonies, both grouped by city (municipality), ready to be imported into Odoo with the necessary relationships.
+## About
+This project aims to process city, colony and postal code (zip code) data files to generate two ODS files ready for using as datasets with the validated (aginst a fiscal dataset) relationships between states, cities, zipcodes, and colonies in Mexico.
+
+Originally developed for Odoo v16, but the resulting dataset has been succesfully imported on several non-Odoo databases.
 
 I am exclusively distributing the Python script, adhering to the distribution limitations set by Correos de México concerning the sharing of catalogs and processed data.
+
+## Description
+The city file is exported from Odoo 16+, while the zip code and colony files are obtained from the Correos de México website. The validation file is obtained from the SAT website.
+The output consists of two files containing zip codes and colonies, both grouped by city (municipality), ready to be imported into Odoo with the necessary relationships.
 
 It's important to note that this script does not automatically add new entries for cities (municipalities) found in the Correos de Mexico catalog.
 It retains those record cells as empty (or at least it should, maybe it crashes). To address this, it's recommended to either develop a script that identifies and incorporates these new cities or manually create an ODS file for import, the later is especially recommended if the number of newly discovered cities is manageable.
@@ -78,5 +82,5 @@ If you find any bugs or have ideas to improve the project, you are welcome to co
 6. Create a pull request in the original repository.
 
 ## License
-The goal of this project is to update the database of your Odoo instances. It is not intended for direct commercial use and requires you to be a customer of Correos de México.
+The goal of this project is to update the database of your projects. It is not intended for direct commercial use and requires you to be a customer of Correos de México.
 The Python script itself is distributed under [GNU GENERAL PUBLIC LICENSE](LICENSE).
