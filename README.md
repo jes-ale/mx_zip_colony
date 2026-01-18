@@ -1,8 +1,8 @@
 # Readme mx_zip_colony/correos_de_mexico
 
 ## Description
-This project aims to process city and postal code (zip code) data files to generate two ODS files with the processed information. 
-The city file is exported from Odoo 16+, while the zip code and colony file is obtained from the Correos de México website. The validation file is obtained from the SAT website.
+This project aims to process city, colony and postal code (zip code) data files to generate two ODS files ready for using as datasets with the validated (aginst a fiscal dataset) relationships between states, cities, zipcodes, and colonies in Mexico. 
+The city file is exported from Odoo 16+, while the zip code and colony files are obtained from the Correos de México website. The validation file is obtained from the SAT website.
 The output consists of two files containing zip codes and colonies, both grouped by city (municipality), ready to be imported into Odoo with the necessary relationships.
 
 I am exclusively distributing the Python script, adhering to the distribution limitations set by Correos de México concerning the sharing of catalogs and processed data.
