@@ -1,0 +1,160 @@
+# Quadro Data Processing Toolkit - Git Ignore File
+# Evita subir metadatos, archivos procesados y configuraciones locales
+
+# DIRECTORIOS DE TRABAJO DE LA APLICACIÓN
+/config/
+/salidas/
+/logs/
+/input/
+/output/
+/backup/
+/data/
+/temp/
+/tmp/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos de entorno virtual
+bin/
+lib/
+include/
+pyvenv.cfg
+pip-selfcheck.json
+.Python
+
+# Dependencias de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ARCHIVOS DE CONFIGURACIÓN LOCAL Y METADATOS
+# Configuración de la aplicación (generados localmente)
+config/preferences.json
+config/history.json
+config/metadata.json
+*.local.json
+*.local.config
+
+# Archivos de estado de la aplicación
+*.state
+*.session
+*.cache
+
+# Archivos de salida de procesamiento
+*_output.*
+*_processed.*
+*_resultado.*
+*_part*
+*_merge.*
+*_split.*
+*_cleaned.*
+*_mapped.*
+
+# Archivos de datos en general
+.ods
+.csv
+.xml
+.xlsx
+.xls
+
+*.ods
+*.csv
+*.xml
+*.xlsx
+*.xls
+
+# Backup automáticos
+*.bak
+*.backup
+*.tmp
+
+# ARCHIVOS DE LOGS
+*.log
+*.log.*
+logs/*.log
+!logs/.gitkeep
+
+# ARCHIVOS DE SISTEMA Y EDITORES
+# Sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de proyecto específicos de IDEs
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de bloqueo de la aplicación
+*.lock
+.app.lock
+
+# Archivos temporales de procesamiento
+~$*
+*.tmp
+*.temp
+
+# Nunca subir credenciales
+*.key
+*.pem
+*.crt
+*.secret
+config.ini
+secrets.json
+credentials.json
+.env
+.env.local
+.env.*.local
+
+# Instaladores y paquetes
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.deb
+*.rpm
+
+# Archivos de compilación
+/build/
+/dist/
+
+# ARCHIVOS DE PRUEBA PERSONALES
+/test_files/
+/samples/local/
+/debug/
+/profiling/
